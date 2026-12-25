@@ -19,7 +19,7 @@ brew install brainchop
 
 - `brainchop` — unified CLI dispatcher (`brainchop input.nii.gz -m mindmap -o labels.nii.gz`)
 - `brainchop-mindgrab` — modality-agnostic skull stripping
-- `brainchop-mindgrab-fast` — fast 8-channel omnimodal skull stripping (DEEP13)
+- `brainchop-mindgrab-fast` — fast 8-channel omnimodal skull stripping (DEEP13, v1.1)
 - `brainchop-mindmap-fast` — fast 16-channel, 18-class segmentation (v4.1)
 - `brainchop-mindmap` — high-accuracy 24-channel, 18-class segmentation + `--pve` tissue fractions (v4.0)
 - `brainchop-mindsnap` — 24-channel, 104-class Desikan-Killiany parcellation (v4.0)
