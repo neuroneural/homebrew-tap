@@ -5,15 +5,15 @@ class Brainchop < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/neuroneural/brainchop-core/releases/download/v1.2.0/brainchop-1.2.0-macos-arm64.tar.gz"
-      sha256 "77a5194f845b91e6b03824cfb094ecdd289a05c6ed524056bed6d1e5ba08be91"
+      url "https://github.com/neuroneural/brainchop-core/releases/download/v1.2.3/brainchop-1.2.3-macos-arm64.tar.gz"
+      sha256 "1932d96a6e17de3fd929248cbb01da19d00e7cb5035a8a22cd753317ef3bf774"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/neuroneural/brainchop-core/releases/download/v1.2.0/brainchop-1.2.0-linux-x86_64.tar.gz"
-      sha256 "8c3baae36afdda336de7c94efd95778ff61956a6e75f6e49366e91a4f2ae60df"
+      url "https://github.com/neuroneural/brainchop-core/releases/download/v1.2.3/brainchop-1.2.3-linux-x86_64.tar.gz"
+      sha256 "0d5379455a8e495b2880042de38f505ee5fa03116f96d4393bd450449ac98f43"
     end
   end
 
